@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hw2_height_regression",
+  "source_file": "HW2.sas",
+  "source_blob_sha": "295edb8bb7e3ac09516577b6f3a1d67976869e11",
+  "source_commit": "bf1b60060f06deafa753e6924478bb7dbbda9e24",
+  "notes": "PROC MEANS/STANDARD/CORR/REG on paired respondent/partner height data. Original PROC IMPORT read a hardcoded local path (Chinese_health_&_family_life_study.txt); replaced with inline DATALINES carrying 25 mock rows in the same R_height/A_height shape. SGPLOT and the DATA _NULL_ PUT-calculator blocks (hand-copied regression coefficients) were dropped as non-essential to the compatibility check; all PROC MEANS/STANDARD/CORR/REG statements kept verbatim."
+}

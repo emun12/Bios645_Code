@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T19:33:00Z",
+  "_captured_run_id": "r_c4cfd32d219e4252bdd2aee50549b342",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA steroid",
+    "NOTE: DATA steroid2",
+    "NOTE: DATA steroid3",
+    "NOTE: PROC REG data=steroid3",
+    "NOTE: PROC CORR data=steroid"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

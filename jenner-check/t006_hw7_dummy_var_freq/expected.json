@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T19:45:00Z",
+  "_captured_run_id": "r_cd427331ca7040119ff89081cd3a3800",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA tooth_new",
+    "NOTE: PROC FREQ",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC REG data=tooth_new"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

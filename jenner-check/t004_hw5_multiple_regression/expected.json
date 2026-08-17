@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T19:37:00Z",
+  "_captured_run_id": "r_a2ad252656b54c7d8cd18a0d41db236b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA pima",
+    "NOTE: PROC REG data=pima",
+    "NOTE: Output dataset work.pima_resid written.",
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: DATA pima_resid2"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
