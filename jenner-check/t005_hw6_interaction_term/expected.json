@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T19:41:00Z",
+  "_captured_run_id": "r_17f3c477890d45ac84b43c0d78547d08",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA swiss",
+    "NOTE: DATA swiss_new",
+    "NOTE: PROC REG data=swiss_new",
+    "NOTE: Output dataset work.swiss_resid3 written.",
+    "NOTE: PROC SGPLOT data=swiss_resid3"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

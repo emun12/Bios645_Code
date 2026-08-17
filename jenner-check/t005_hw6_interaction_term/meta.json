@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_hw6_interaction_term",
+  "source_file": "HW6.sas",
+  "source_blob_sha": "a015a4ddbbb64bd01b9fcfa36aba78a666aeb71f",
+  "source_commit": "bf1b60060f06deafa753e6924478bb7dbbda9e24",
+  "notes": "Multi-predictor regression with a hand-built interaction term (education*catholic) and the dotted name-literal variable 'infant.mortality'n carried through PROC MEANS/REG/SGPLOT (needs VALIDVARNAME=ANY, added to autoexec.sas). Original PROC IMPORT read a hardcoded local path (Swiss_fertility.txt); replaced with inline DATALINES carrying 21 synthetic municipality-level rows in the original column shape (this is aggregate/ecological data, not individual records). All PROC MEANS/REG/UNIVARIATE/SGPLOT statements kept verbatim; the DATA _NULL_ hand-calculator block (copy-pasted coefficients) dropped as non-essential."
+}

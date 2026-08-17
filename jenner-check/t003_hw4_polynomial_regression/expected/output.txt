@@ -1,0 +1,95 @@
+                                                  The MEANS Procedure
+
+ Variable        N     Minimum      Median     Maximum           Mean     Std Dev    Skewness    Kurtosis
+ --------------------------------------------------------------------------------------------------------
+ steroid        25       5.100      22.900      28.400         21.668       5.888      -1.493       2.033
+ age            25      14.000      26.000      38.000         26.000       7.360       0.000      -1.200
+ --------------------------------------------------------------------------------------------------------
+
+                    The CORR Procedure
+                        2 Variables:    steroid   age
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+steroid         25  21.66800   5.88775  541.70000   5.10000  28.40000
+age             25  26.00000   7.35980  650.00000  14.00000  38.00000
+   Pearson Correlation Coefficients, N = 25
+          Prob > |r| under H0: Rho=0
+             steroid       age
+--------  --------  --------
+steroid    1.00000   0.47780
+              .       0.0157
+age        0.47780   1.00000
+            0.0157      .
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: steroid                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       189.93047    189.93047      6.80    0.0157
+Error                  23       642.04393     27.91495                    
+Lack of Fit            23       642.04393     27.91495         .         .
+Pure Error              0         0.00000            .                    
+Corrected Total        24       831.97440                                 
+
+Root MSE           5.28346    R-Square            0.2283
+Dependent Mean      21.66800    Adj R-Sq            0.1947
+Coeff Var         24.38370
+
+                                              Parameter Estimates                                              
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+---------  --------  --------  --------------  --------  --------  ---------------------  ---------------------
+Intercept         1  11.73000         3.95378      2.97    0.0069                3.55098               19.90902
+age               1   0.38223         0.14654      2.61    0.0157                0.07910                0.68537
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: steroid                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2       777.63951    388.81976    157.43    <.0001
+Error                  22        54.33489      2.46977                    
+Lack of Fit            22        54.33489      2.46977         .         .
+Pure Error              0         0.00000            .                    
+Corrected Total        24       831.97440                                 
+
+Root MSE           1.57155    R-Square            0.9347
+Dependent Mean      21.66800    Adj R-Sq            0.9288
+Coeff Var          7.25286
+
+                       Parameter Estimates                        
+
+Variable         DF   Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  ---------  --------------  --------  --------
+Intercept         1  -53.47696         4.38763    -12.19    <.0001
+age               1    5.81614         0.35494     16.39    <.0001
+age2              1   -0.10450         0.00677    -15.43    <.0001
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: steroid                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3       821.38218    273.79406    542.82    <.0001
+Error                  21        10.59222      0.50439                    
+Lack of Fit            21        10.59222      0.50439         .         .
+Pure Error              0         0.00000            .                    
+Corrected Total        24       831.97440                                 
+
+Root MSE           0.71021    R-Square            0.9873
+Dependent Mean      21.66800    Adj R-Sq            0.9854
+Coeff Var          3.27767
+
+                                               Parameter Estimates                                               
+
+Variable         DF    Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+---------  --------  ----------  --------------  --------  --------  ---------------------  ---------------------
+Intercept         1  -122.10111         7.63110    -16.00    <.0001             -137.97086             -106.23137
+age               1    14.58059         0.95471     15.27    <.0001               12.59515               16.56602
+age2              1    -0.45787         0.03807    -12.03    <.0001               -0.53703               -0.37870
+age3              1     0.00453         0.00049      9.31    <.0001                0.00352                0.00554
+

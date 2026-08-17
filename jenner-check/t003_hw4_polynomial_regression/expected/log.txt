@@ -1,0 +1,42 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA steroid
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote steroid (25 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC CORR data=steroid
+
+NOTE: PROC REG data=steroid
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: PROC REG ODS Graphics generated.
+NOTE: DATA steroid2
+
+
+NOTE: Read 25 rows from steroid.
+NOTE: Wrote steroid2 (25 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC REG data=steroid2
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: PROC REG ODS Graphics generated.
+NOTE: DATA steroid3
+
+
+NOTE: Read 25 rows from steroid2.
+NOTE: Wrote steroid3 (25 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC REG data=steroid3
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: PROC REG ODS Graphics generated.

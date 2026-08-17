@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_hw7_dummy_var_freq",
+  "source_file": "HW7.sas",
+  "source_blob_sha": "3ead175c247930100eba5c2ec44bd27dbe7abb2a",
+  "source_commit": "bf1b60060f06deafa753e6924478bb7dbbda9e24",
+  "notes": "IF/THEN dummy-variable construction (typeNum from type), a hand-built interaction term, PROC FREQ crosstab to confirm the dummy coding, and PROC REG with the VIF option (collinearity diagnostics). Original PROC IMPORT read a hardcoded local path (Tooth_growth.txt); replaced with inline DATALINES carrying 24 synthetic rows in the original type/dose/length shape. SGPLOT scatter/LOESS overlays and the coefficient hand-calculator DATA _NULL_ blocks dropped as non-essential; all PROC FREQ/MEANS/REG statements kept verbatim."
+}

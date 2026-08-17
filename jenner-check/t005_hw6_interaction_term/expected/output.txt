@@ -1,0 +1,140 @@
+                                                  The MEANS Procedure
+
+ Variable                N     Minimum      Median     Maximum           Mean     Std Dev    Skewness    Kurtosis
+ ----------------------------------------------------------------------------------------------------------------
+ fertility              21      54.100      76.900      92.500         76.705      11.160      -0.258      -0.692
+ examination            21       3.000      15.000      28.000         14.143       6.966      -0.052      -0.826
+ agriculture            21      15.000      42.400      92.500         47.510      24.189       0.556      -0.990
+ education              21       3.000      12.000      22.000         10.952       6.045       0.404      -0.991
+ catholic               21       4.520      39.650      98.610         46.863      38.054       0.295      -1.822
+ infant.mortality       21      15.700      20.900      25.400         21.205       2.176      -0.069       1.545
+ ----------------------------------------------------------------------------------------------------------------
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: fertility                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   4      1872.35472    468.08868     12.10    0.0001
+Error                  16       618.75480     38.67217                    
+Corrected Total        20      2491.10952                                 
+
+Root MSE           6.21870    R-Square            0.7516
+Dependent Mean      76.70476    Adj R-Sq            0.6895
+Coeff Var          8.10731
+
+                                                 Parameter Estimates                                                  
+
+Variable                DF  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+----------------  --------  --------  --------------  --------  --------  ---------------------  ---------------------
+Intercept                1  84.07534        17.71744      4.75    0.0002               46.51606              121.63463
+agriculture              1  -0.28779         0.09026     -3.19    0.0057               -0.47914               -0.09643
+examination              1  -0.72778         0.25816     -2.82    0.0123               -1.27504               -0.18051
+catholic                 1   0.27102         0.05602      4.84    0.0002                0.15227                0.38977
+infant.mortality         1   0.18363         0.77399      0.24    0.8155               -1.45715                1.82442
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  RESIDS  (Residual)
+
+                                                        Moments
+
+N                                 21    Sum Weights                       21
+Mean                       -0.000000    Sum Observations           -0.000001
+Std Deviation               5.562170    Variance                   30.937740
+Skewness                    0.080412    Kurtosis                   -1.110856
+Uncorrected SS            618.754795    Corrected SS              618.754795
+Coeff Variation       -11680557860.789455    Std Error Mean              1.213765
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      -0.000000  Std Deviation   5.562170
+Median    -0.402060  Variance       30.937740
+Mode              .  Range          18.866786
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -9.135371
+1%          -9.135371
+5%          -7.705403
+10%         -7.696077
+25% Q1      -4.331315
+50% Median  -0.402060
+75% Q3       4.520224
+90%          7.079678
+95%          7.231289
+99%          9.731415
+100% Max     9.731415
+
+         Extreme Observations          
+
+      Lowest              Highest
+    Value       Obs     Value       Obs
+---------  --------  --------  --------
+-9.135371        21  6.037619         1
+-7.705403        16  6.556048         3
+-7.696077         5  7.079678         8
+-5.331322         7  7.231289         9
+-4.337994        20  9.731415        10
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t         0    Pr > |t|    1.0000
+                                    Sign           M      -0.5    Pr >= |M|   1.0000
+                                    Signed Rank    S      -1.5    Pr >= |S|   0.9599
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: fertility                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   5      1996.71491    399.34298     12.12    <.0001
+Error                  15       494.39462     32.95964                    
+Corrected Total        20      2491.10952                                 
+
+Root MSE           5.74105    R-Square            0.8015
+Dependent Mean      76.70476    Adj R-Sq            0.7354
+Coeff Var          7.48461
+
+                                                  Parameter Estimates                                                  
+
+Variable                DF   Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+----------------  --------  ---------  --------------  --------  --------  ---------------------  ---------------------
+Intercept                1  100.30189        18.36632      5.46    <.0001               61.15501              139.44878
+education                1   -0.62728         0.32293     -1.94    0.0711               -1.31559                0.06103
+agriculture              1   -0.26994         0.08384     -3.22    0.0057               -0.44863               -0.09125
+examination              1   -0.69275         0.23901     -2.90    0.0110               -1.20219               -0.18331
+catholic                 1    0.20274         0.06253      3.24    0.0055                0.06946                0.33602
+infant.mortality         1   -0.17005         0.73737     -0.23    0.8207               -1.74172                1.40163
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: fertility                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3      1510.19740    503.39913      8.72    0.0010
+Error                  17       980.91212     57.70071                    
+Corrected Total        20      2491.10952                                 
+
+Root MSE           7.59610    R-Square            0.6062
+Dependent Mean      76.70476    Adj R-Sq            0.5367
+Coeff Var          9.90303
+
+                                              Parameter Estimates                                              
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+---------  --------  --------  --------------  --------  --------  ---------------------  ---------------------
+Intercept         1  75.81497         9.85683      7.69    <.0001               55.01889               96.61106
+education         1  -0.46965         0.69013     -0.68    0.5053               -1.92570                0.98641
+catholic          1   0.18441         0.13210      1.40    0.1807               -0.09430                0.46312
+interact          1  -0.00737         0.01341     -0.55    0.5901               -0.03567                0.02094
+

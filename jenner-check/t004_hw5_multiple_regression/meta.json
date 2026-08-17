@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_hw5_multiple_regression",
+  "source_file": "HW5.sas",
+  "source_blob_sha": "1624bcbf9187e8742118e32ff6941b36192c1151",
+  "source_commit": "bf1b60060f06deafa753e6924478bb7dbbda9e24",
+  "notes": "Five-predictor multiple regression (glucose on pregnancies/dia_bp/skin_fold/bmi/age), PROC REG OUTPUT OUT= residuals, and PROC UNIVARIATE with QQPLOT on the residual column — the extreme-observation workflow that is the point of this homework. Original PROC IMPORT read a hardcoded local path (Pima_fasting_glucose.txt); replaced with inline DATALINES carrying 24 fully synthetic rows (no real individual health records used) in the original glucose/pregnancies/dia_bp/skin_fold/bmi/age shape. SGPLOT histograms dropped as non-essential; all PROC MEANS/REG/UNIVARIATE statements kept verbatim."
+}

@@ -1,0 +1,158 @@
+                          Simple Descriptive Statistics for the height of the Responding Women
+
+                                                  The MEANS Procedure
+
+ Variable        N     Minimum      Median     Maximum           Mean     Std Dev    Skewness    Kurtosis
+ --------------------------------------------------------------------------------------------------------
+ R_height       25     153.600     161.500     171.600        162.196       5.043       0.175      -0.830
+ --------------------------------------------------------------------------------------------------------
+
+                     Simple Descriptive Statistics for the height of the Responding Women's partner
+
+                                                  The MEANS Procedure
+
+ Variable        N     Minimum      Median     Maximum           Mean     Std Dev    Skewness    Kurtosis
+ --------------------------------------------------------------------------------------------------------
+ A_height       25     166.400     173.700     181.200        173.900       4.457       0.050      -1.213
+ --------------------------------------------------------------------------------------------------------
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: A_height                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       464.80470    464.80470    894.21    <.0001
+Error                  23        11.95530      0.51980                    
+Corrected Total        24       476.76000                                 
+
+Root MSE           0.72097    R-Square            0.9749
+Dependent Mean     173.90000    Adj R-Sq            0.9738
+Coeff Var          0.41459
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  32.35544         4.73561      6.83    <.0001
+R_height          1   0.87268         0.02918     29.90    <.0001
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: R_height                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       595.02489    595.02489    894.21    <.0001
+Error                  23        15.30471      0.66542                    
+Corrected Total        24       610.32960                                 
+
+Root MSE           0.81573    R-Square            0.9749
+Dependent Mean     162.19600    Adj R-Sq            0.9738
+Coeff Var          0.50293
+
+                       Parameter Estimates                        
+
+Variable         DF   Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  ---------  --------------  --------  --------
+Intercept         1  -32.07914         6.49883     -4.94    <.0001
+A_height          1    1.11717         0.03736     29.90    <.0001
+
+                    The CORR Procedure
+                     2 Variables:    R_height   A_height
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+R_height        25   0.00000   1.00000   0.00000  -1.70459   1.86482
+A_height        25  -0.00000   1.00000  -0.00000  -1.68274   1.63787
+   Pearson Correlation Coefficients, N = 25
+          Prob > |r| under H0: Rho=0
+            R_HEIGHT  A_HEIGHT
+--------  --------  --------
+R_HEIGHT   1.00000   0.98738
+              .       <.0001
+A_HEIGHT   0.98738   1.00000
+            <.0001      .
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: A_height                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1        23.39817     23.39817    894.21    <.0001
+Error                  23         0.60183      0.02617                    
+Corrected Total        24        24.00000                                 
+
+Root MSE           0.16176    R-Square            0.9749
+Dependent Mean      -0.00000    Adj R-Sq            0.9738
+Coeff Var     -2261030086536369.00000
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  -0.00000         0.03235     -0.00    1.0000
+R_HEIGHT          1   0.98738         0.03302     29.90    <.0001
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: A_height                                              
+
+Source                 DF  Sum of Squares  Mean Square    F Value    Pr > F
+---------------  --------  --------------  -----------  ---------  --------
+Model                   1       440.53994    440.53994  501249.79    <.0001
+Error                  24        36.22006      1.50917                     
+Corrected Total        25       476.76000                                  
+
+Root MSE           1.22848    R-Square            1.0000
+Dependent Mean     173.90000    Adj R-Sq            1.0000
+Coeff Var          0.70643
+
+                      Parameter Estimates                       
+
+Variable        DF  Estimate  Standard Error   t Value  Pr > |t|
+--------  --------  --------  --------------  --------  --------
+R_height         1   1.07197         0.00151    707.99    <.0001
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: A_height                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       464.80470    464.80470    894.21    <.0001
+Error                  23        11.95530      0.51980                    
+Corrected Total        24       476.76000                                 
+
+Root MSE           0.72097    R-Square            0.9749
+Dependent Mean     173.90000    Adj R-Sq            0.9738
+Coeff Var          0.41459
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  32.35544         4.73561      6.83    <.0001
+R_height          1   0.87268         0.02918     29.90    <.0001
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: A_height                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       464.80470    464.80470    894.21    <.0001
+Error                  23        11.95530      0.51980                    
+Corrected Total        24       476.76000                                 
+
+Root MSE           0.72097    R-Square            0.9749
+Dependent Mean     173.90000    Adj R-Sq            0.9738
+Coeff Var          0.41459
+
+                                              Parameter Estimates                                              
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+---------  --------  --------  --------------  --------  --------  ---------------------  ---------------------
+Intercept         1  32.35544         4.73561      6.83    <.0001               22.55909               42.15179
+R_height          1   0.87268         0.02918     29.90    <.0001                0.81231                0.93305
+

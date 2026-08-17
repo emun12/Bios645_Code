@@ -1,0 +1,57 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option VALIDVARNAME changed to ANY.
+NOTE: DATA swiss
+
+NOTE: Processing inline DATALINES (21 lines)
+
+NOTE: Read 21 rows from DATALINES.
+NOTE: Wrote swiss (21 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC REG data=swiss
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: PROC REG ODS Graphics generated.
+NOTE: PROC REG data=swiss
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: Output dataset work.swiss_resid written.
+NOTE: PROC UNIVARIATE
+NOTE: PROC REG data=swiss
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: PROC REG ODS Graphics generated.
+NOTE: DATA swiss_new
+
+
+NOTE: Read 21 rows from swiss.
+NOTE: Wrote swiss_new (21 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC REG data=swiss_new
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: PROC REG ODS Graphics generated.
+NOTE: PROC REG data=swiss_new
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: Output dataset work.swiss_resid3 written.
+NOTE: PROC SGPLOT data=swiss_resid3
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
